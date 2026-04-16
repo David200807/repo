@@ -1,0 +1,5 @@
+#Cajaflex{display: flex;flex-wrap: wrap;}
+div{flex-basis: 5;}
+
+h2{border: 5px solid black;}
+p{border: 5px solid black;}
